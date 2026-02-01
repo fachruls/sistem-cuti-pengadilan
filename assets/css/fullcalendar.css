@@ -1,0 +1,183 @@
+body {
+    background: #f4f7f6;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.header {
+    background: #0f6b3d;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.sidebar {
+    width: 250px;
+    background: #222;
+    height: 100vh;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    padding: 20px 0;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar li {
+    padding: 12px 20px;
+    border-bottom: 1px solid #333;
+}
+
+.sidebar a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    color: #0f6b3d;
+    background: #444;
+    padding-left: 25px;
+}
+
+.content {
+    margin-left: 250px;
+    padding: 80px 40px 40px;
+    width: calc(100% - 250px);
+}
+
+/* Untuk mobile */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 60px;
+    }
+    .sidebar a span {
+        display: none;
+    }
+    .content {
+        margin-left: 60px;
+        width: calc(100% - 60px);
+    }
+}
+
+/* Button */
+.btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-green {
+    background: #2ecc71;
+}
+
+.btn-yellow {
+    background: #f39c12;
+}
+
+.btn-red {
+    background: #e74c3c;
+}
+
+/* Table */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 20px 0;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #f8f9fa;
+    font-weight: bold;
+}
+
+/* Card */
+.card {
+    padding: 20px;
+    border-radius: 8px;
+    color: white;
+    text-align: center;
+    margin: 10px;
+    min-width: 200px;
+}
+
+.green { background: #2ecc71; }
+.blue { background: #3498db; }
+.yellow { background: #f39c12; }
+.teal { background: #1abc9c; }
+.red { background: #e74c3c; }
+
+.stat-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/* Form */
+.form-group {
+    margin: 15px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input[type="date"] {
+    padding: 8px;
+}
+
+button {
+    padding: 10px 20px;
+    background: #0f6b3d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0a4d2a;
+}
+
+a {
+    color: #0f6b3d;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
